@@ -25,5 +25,14 @@ Step 5 – UX & Testing:
 
 Save all outputs into the _bmad-output folder.
 
+
+=======================
+Output:
+Step 1: target architecture diagram with microservices, event bus, and saga flow
+Step 2: backlog epics, user stories, acceptance criteria, and sprint plan
+Step 3: C4 container diagram, API contract summary, and database schema suggestions
+Step 4: Node.js/Express scaffolding, Sequelize model/migration examples, test stubs, and React frontend skeleton
+Step 5: checkout UX notes and testing scenarios
+
 <img width="959" height="473" alt="image" src="https://github.com/user-attachments/assets/ce74bfd1-d461-4a3e-b849-bca002e8c4a3" />
 
