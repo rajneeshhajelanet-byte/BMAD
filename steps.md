@@ -24,3 +24,6 @@ Step 5 – UX & Testing:
 - Test Agent: Unit tests and integration scenarios for order creation → payment → notification.
 
 Save all outputs into the _bmad-output folder.
+
+<img width="959" height="473" alt="image" src="https://github.com/user-attachments/assets/ce74bfd1-d461-4a3e-b849-bca002e8c4a3" />
+
